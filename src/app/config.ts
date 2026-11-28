@@ -172,8 +172,19 @@ export const pagesConfig: PageItem[] = [
   {
     title: "Resident Evil",
     background: "#000000", // black
-    tilesPerPage: 3,
+    tilesPerPage: 4,
     games: [
+      {
+        id: 15,
+        title: 'Resident Evil 0',
+        category: 'aant spele',
+        rating: 5,
+        badge: {
+          text: '(11/ʼ26)',
+          color: '#ffd700'
+        },
+        iconPath: '/fav-games/images/re0.jpg',
+      },
       {
         id: 15,
         title: 'Resident Evil 7: Biohazard',
