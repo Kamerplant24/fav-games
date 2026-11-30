@@ -34,7 +34,7 @@ export const pagesConfig: PageItem[] = [
     background: '#000000',
     profilePicture: '/fav-games/images/crab-rave.gif',
     title: 'Mi Games',
-    description: 'mijn favo games',
+    description: 'mijn games',
   },
   {
     title: "Wii U",
