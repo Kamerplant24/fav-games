@@ -177,10 +177,10 @@ export const pagesConfig: PageItem[] = [
       {
         id: 15,
         title: 'Resident Evil 0',
-        category: 'aant spele',
-        rating: 5,
+        category: 'echt wel leuke puzzels die goed in elkaar zitten, maar je ziet wel echt aan alles dat het spel gewoon oud is en geen goede animaties heeft wat de story wel hard raakt',
+        rating: 5.7,
         badge: {
-          text: '(11/ʼ26)',
+          text: '(12/ʼ26)',
           color: '#ffd700'
         },
         iconPath: '/fav-games/images/re0.jpg',
