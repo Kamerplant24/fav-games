@@ -395,4 +395,18 @@ export const pagesConfig: PageItem[] = [
       },
     ]
   },
+    {
+    title: "Until Dawn",
+    background: "#000000",
+    tilesPerPage: 1,
+    games: [
+      {
+        id: 26,
+        title: 'Until Dawn',
+        category: 'aant spele',
+        rating: 5,
+        iconPath: '/fav-games/images/untildawn.jpg',
+      },
+    ]
+  },
 ];
