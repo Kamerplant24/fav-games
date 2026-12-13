@@ -403,8 +403,8 @@ export const pagesConfig: PageItem[] = [
       {
         id: 26,
         title: 'Until Dawn',
-        category: 'aant spele',
-        rating: 5,
+        category: 'sterke story, op sommige momenten echt wel een grof spel, speelt heel vloeiend met goede cutscenes',
+        rating: 8.6,
         iconPath: '/fav-games/images/untildawn.jpg',
       },
     ]
